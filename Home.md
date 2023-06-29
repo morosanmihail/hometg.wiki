@@ -16,7 +16,7 @@ Then be able to manage the collection outside of Delver Lens however needed.
 
 ## Installation
 
-[Link to page here]
+[For installation details, please go here.](https://github.com/morosanmihail/hometg/wiki/Installation)
 
 ## Features
 
