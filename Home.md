@@ -7,7 +7,7 @@ The main goal is to allow you to keep track of your card collection on your own 
 
 With self-hosted software you can choose which version of it you want, you have full control over your data, you can build things on top of it as you wish and you can hide it away from the rest of the world. 
 
-# Example use case
+## Example use case
 
 The main use case is to scan cards with Delver Lens, then using its HTTP request feature, add the cards to HomeTG as well.
 Then be able to manage the collection outside of Delver Lens however needed.
@@ -20,4 +20,4 @@ Then be able to manage the collection outside of Delver Lens however needed.
 
 ## Features
 
-[Link to features here]
+[For features, please go here.](https://github.com/morosanmihail/hometg/wiki/Features)
